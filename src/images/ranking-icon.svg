@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- 成绩与排名图标 -->
+  <defs>
+    <linearGradient id="rankingGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066cc" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#004080" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- 图表容器 -->
+  <rect x="12" y="18" width="40" height="32" rx="4" ry="4" fill="url(#rankingGradient)"/>
+  
+  <!-- 坐标轴 -->
+  <line x1="16" y1="18" x2="16" y2="48" stroke="white" stroke-width="1.5" stroke-opacity="0.7"/>
+  <line x1="16" y1="48" x2="52" y2="48" stroke="white" stroke-width="1.5" stroke-opacity="0.7"/>
+  
+  <!-- 趋势线 -->
+  <path d="M16,48 L22,44 L28,42 L34,36 L40,32 L46,28 L52,22" stroke="white" stroke-width="2" fill="none" stroke-opacity="0.9"/>
+  
+  <!-- 数据点 -->
+  <circle cx="16" cy="48" r="2" fill="white"/>
+  <circle cx="22" cy="44" r="2" fill="white"/>
+  <circle cx="28" cy="42" r="2" fill="white"/>
+  <circle cx="34" cy="36" r="2" fill="white"/>
+  <circle cx="40" cy="32" r="2" fill="white"/>
+  <circle cx="46" cy="28" r="2" fill="white"/>
+  <circle cx="52" cy="22" r="2" fill="white"/>
+</svg>

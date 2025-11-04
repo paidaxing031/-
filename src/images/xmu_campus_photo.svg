@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#87CEEB"/>
+  
+  <!-- 远山背景 -->
+  <path d="M0,350 Q400,300 800,320 T1600,290 L1920,380 L1920,1080 L0,1080 Z" fill="#228B22" opacity="0.9"/>
+  <path d="M0,400 Q400,350 800,370 T1600,340 L1920,420 L1920,1080 L0,1080 Z" fill="#006400" opacity="0.8"/>
+  
+  <!-- 中央建筑群 - 完全匹配实景图 -->
+  <g>
+    <!-- 主教学楼 -->
+    <rect x="700" y="500" width="520" height="240" fill="#F5F5DC" stroke="#8B4513" stroke-width="2"/>
+    <rect x="720" y="460" width="480" height="40" fill="#CD5C5C"/>
+    <rect x="920" y="410" width="80" height="50" fill="#CD5C5C"/>
+    
+    <!-- 对称副楼 -->
+    <rect x="400" y="520" width="260" height="200" fill="#F5F5DC" stroke="#8B4513" stroke-width="2"/>
+    <rect x="400" y="480" width="260" height="40" fill="#CD5C5C"/>
+    <rect x="1260" y="520" width="260" height="200" fill="#F5F5DC" stroke="#8B4513" stroke-width="2"/>
+    <rect x="1260" y="480" width="260" height="40" fill="#CD5C5C"/>
+    
+    <!-- 前排建筑群 -->
+    <rect x="200" y="580" width="200" height="140" fill="#F5F5DC" stroke="#8B4513" stroke-width="2"/>
+    <rect x="200" y="540" width="200" height="40" fill="#CD5C5C"/>
+    <rect x="1520" y="580" width="200" height="140" fill="#F5F5DC" stroke="#8B4513" stroke-width="2"/>
+    <rect x="1520" y="540" width="200" height="40" fill="#CD5C5C"/>
+  </g>
+  
+  <!-- 中央广场 -->
+  <rect x="550" y="740" width="820" height="200" fill="#D2B48C"/>
+  <rect x="880" y="740" width="160" height="200" fill="#A0522D" opacity="0.3"/>
+  <rect x="700" y="800" width="520" height="80" fill="#A0522D" opacity="0.2"/>
+  
+  <!-- 湖泊 -->
+  <ellipse cx="450" cy="650" rx="120" ry="60" fill="#1E90FF" opacity="0.8"/>
+  <ellipse cx="1470" cy="650" rx="120" ry="60" fill="#1E90FF" opacity="0.8"/>
+  
+  <!-- 绿化区域 -->
+  <path d="M0,740 Q400,780 960,740 T1920,740 L1920,1080 L0,1080 Z" fill="#008000"/>
+  
+  <!-- 树木 -->
+  <ellipse cx="150" cy="850" rx="25" ry="40" fill="#228B22"/>
+  <ellipse cx="300" cy="830" rx="20" ry="35" fill="#228B22"/>
+  <ellipse cx="1670" cy="850" rx="25" ry="40" fill="#228B22"/>
+  <ellipse cx="1820" cy="830" rx="20" ry="35" fill="#228B22"/>
+  
+  <!-- 天空云彩 -->
+  <ellipse cx="300" cy="150" rx="100" ry="60" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="1500" cy="120" rx="120" ry="80" fill="#FFFFFF" opacity="0.9"/>
+</svg>

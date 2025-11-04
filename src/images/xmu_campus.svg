@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <!-- 优化的厦门大学实景矢量图 -->
+  <rect width="1920" height="1080" fill="#E6F2FF"/>
+  
+  <!-- 远山背景 - 多层渐变 -->
+  <defs>
+    <linearGradient id="mountainGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8BC34A" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#4CAF50" stop-opacity="0.8"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5"/>
+    </filter>
+  </defs>
+  
+  <!-- 远景山脉 -->
+  <path d="M0,300 Q400,220 800,280 T1600,240 L1920,350 L1920,1080 L0,1080 Z" fill="url(#mountainGradient)" filter="url(#blur)"/>
+  
+  <!-- 中景山脉 -->
+  <path d="M0,380 Q400,300 800,360 T1600,320 L1920,450 L1920,1080 L0,1080 Z" fill="#4CAF50"/>
+  
+  <!-- 主建筑群 - 中央主楼 -->
+  <rect x="700" y="550" width="520" height="280" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="2"/>
+  <rect x="730" y="520" width="460" height="30" fill="#E65100"/>
+  <rect x="930" y="480" width="60" height="40" fill="#E65100"/>
+  <rect x="900" y="440" width="120" height="40" fill="#E65100"/>
+  <rect x="850" y="400" width="220" height="40" fill="#E65100"/>
+  <rect x="980" y="550" width="40" height="280" fill="#E0E0E0"/>
+  <circle cx="1000" cy="650" r="15" fill="#0066cc"/>
+  
+  <!-- 左侧建筑群 -->
+  <rect x="300" y="600" width="280" height="220" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="2"/>
+  <rect x="300" y="570" width="280" height="30" fill="#E65100"/>
+  <rect x="350" y="650" width="180" height="170" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="2"/>
+  <rect x="350" y="620" width="180" height="30" fill="#E65100"/>
+  
+  <!-- 右侧建筑群 -->
+  <rect x="1340" y="600" width="280" height="220" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="2"/>
+  <rect x="1340" y="570" width="280" height="30" fill="#E65100"/>
+  <rect x="1390" y="650" width="180" height="170" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="2"/>
+  <rect x="1390" y="620" width="180" height="30" fill="#E65100"/>
+  
+  <!-- 远处建筑群 -->
+  <rect x="150" y="680" width="120" height="60" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="150" y="660" width="120" height="20" fill="#E65100" opacity="0.9"/>
+  <rect x="1250" y="680" width="120" height="60" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="1250" y="660" width="120" height="20" fill="#E65100" opacity="0.9"/>
+  
+  <!-- 中间广场 -->
+  <rect x="500" y="830" width="920" height="180" fill="#F5F5F5"/>
+  <rect x="940" y="830" width="40" height="180" fill="#E0E0E0"/>
+  <rect x="800" y="870" width="320" height="100" fill="#E0E0E0"/>
+  
+  <!-- 绿化区域 -->
+  <path d="M0,830 Q500,900 960,830 T1920,830 L1920,1080 L0,1080 Z" fill="#4CAF50"/>
+  
+  <!-- 点缀树木 -->
+  <ellipse cx="200" cy="900" rx="25" ry="40" fill="#2E7D32"/>
+  <ellipse cx="350" cy="880" rx="20" ry="35" fill="#2E7D32"/>
+  <ellipse cx="1550" cy="900" rx="25" ry="40" fill="#2E7D32"/>
+  <ellipse cx="1700" cy="880" rx="20" ry="35" fill="#2E7D32"/>
+  
+  <!-- 湖水 -->
+  <ellipse cx="500" cy="620" rx="150" ry="60" fill="#2196F3" opacity="0.6"/>
+  <ellipse cx="1400" cy="620" rx="150" ry="60" fill="#2196F3" opacity="0.6"/>
+  <path d="M450,620 Q500,640 550,620 T650,620" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+  <path d="M1350,620 Q1400,640 1450,620 T1550,620" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+  
+  <!-- 天空云 -->
+  <ellipse cx="300" cy="150" rx="80" ry="50" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="400" cy="180" rx="100" ry="60" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="1500" cy="120" rx="100" ry="70" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="1650" cy="150" rx="80" ry="50" fill="#FFFFFF" opacity="0.7"/>
+</svg>
